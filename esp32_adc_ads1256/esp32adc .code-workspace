@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../esp32adc "
+		},
+		{
+			"name": "esp32_adc_ads1256",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

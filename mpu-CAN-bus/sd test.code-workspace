@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../sd test"
+		},
+		{
+			"name": "mpu-CAN-bus",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

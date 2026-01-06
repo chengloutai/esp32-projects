@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "esp32_adc_ads1256",
+			"path": "../esp32_adc_ads1256"
+		},
+		{
+			"name": "eap32_delay",
+			"path": "."
+		},
+		{
+			"name": "esp32_delay_test ",
+			"path": "../esp32_delay_test "
+		}
+	],
+	"settings": {}
+}

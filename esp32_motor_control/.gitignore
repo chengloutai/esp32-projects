@@ -1,0 +1,9 @@
+.pio/
+build/
+libdeps/
+.vscode/
+*.DS_Store
+*.log
+*.pyc
+*.swp
+

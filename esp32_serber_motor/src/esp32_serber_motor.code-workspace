@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "esp32_server_motor ",
+			"path": "../../esp32_server_motor "
+		}
+	],
+	"settings": {}
+}
